@@ -1,0 +1,7 @@
+window_days,metric,article_count,median_change,improved_articles,declined_articles,unchanged_articles
+28,search_impressions,313,29,220,83,10
+28,search_clicks,313,0,91,27,195
+28,ai_impressions,313,7,219,39,55
+14,search_impressions,313,4,194,98,21
+14,search_clicks,313,0,58,24,231
+14,ai_impressions,313,1,166,55,92

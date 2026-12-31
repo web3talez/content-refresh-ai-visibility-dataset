@@ -1,0 +1,10 @@
+[
+  {
+    "rule": "exclude_ten_highest_after_ai",
+    "retained_articles": 303,
+    "excluded_articles": 10,
+    "before_ai_impressions": 1740,
+    "after_ai_impressions": 7872,
+    "median_change": 6
+  }
+]

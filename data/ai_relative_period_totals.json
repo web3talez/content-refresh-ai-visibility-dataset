@@ -1,0 +1,23 @@
+[
+  {
+    "period": "earlier_before",
+    "start_day": -56,
+    "end_day": -29,
+    "article_count": 313,
+    "ai_impressions": 8698
+  },
+  {
+    "period": "immediate_before",
+    "start_day": -28,
+    "end_day": -1,
+    "article_count": 313,
+    "ai_impressions": 10839
+  },
+  {
+    "period": "after",
+    "start_day": 1,
+    "end_day": 28,
+    "article_count": 313,
+    "ai_impressions": 21634
+  }
+]

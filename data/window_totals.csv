@@ -1,0 +1,8 @@
+window_days,metric,article_count,before,after,unit
+28,search_impressions,313,44134,74479,impressions
+28,ai_impressions,313,10839,21634,impressions
+28,search_clicks,313,125,242,clicks
+28,landing_sessions,313,1839,3590,sessions
+14,search_impressions,313,21511,38362,impressions
+14,ai_impressions,313,5949,9369,impressions
+14,search_clicks,313,54,101,clicks

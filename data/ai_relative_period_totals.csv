@@ -1,0 +1,4 @@
+period,start_day,end_day,article_count,ai_impressions
+earlier_before,-56,-29,313,8698
+immediate_before,-28,-1,313,10839
+after,1,28,313,21634

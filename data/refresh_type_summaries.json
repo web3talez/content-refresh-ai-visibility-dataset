@@ -1,0 +1,51 @@
+[
+  {
+    "refresh_type": "Content rewrite",
+    "window_days": 28,
+    "article_count": 284,
+    "median_search_impression_change": 27.0,
+    "median_ai_impression_change": 7.0
+  },
+  {
+    "refresh_type": "Descriptions and metadata",
+    "window_days": 28,
+    "article_count": 296,
+    "median_search_impression_change": 31.5,
+    "median_ai_impression_change": 7.0
+  },
+  {
+    "refresh_type": "Titles and headings",
+    "window_days": 28,
+    "article_count": 263,
+    "median_search_impression_change": 25,
+    "median_ai_impression_change": 6
+  },
+  {
+    "refresh_type": "Internal links",
+    "window_days": 28,
+    "article_count": 265,
+    "median_search_impression_change": 24,
+    "median_ai_impression_change": 6
+  },
+  {
+    "refresh_type": "Structured data",
+    "window_days": 28,
+    "article_count": 307,
+    "median_search_impression_change": 31,
+    "median_ai_impression_change": 7
+  },
+  {
+    "refresh_type": "Images",
+    "window_days": 28,
+    "article_count": 22,
+    "median_search_impression_change": 42.5,
+    "median_ai_impression_change": 6.5
+  },
+  {
+    "refresh_type": "Technical and URL settings",
+    "window_days": 28,
+    "article_count": 14,
+    "median_search_impression_change": 21.5,
+    "median_ai_impression_change": 5.0
+  }
+]

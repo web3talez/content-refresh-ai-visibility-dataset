@@ -1,0 +1,1254 @@
+[
+  {
+    "article_id": "article_00e3861b2443031189c9",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_0229458f15e16e8e76d2",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_0232118310ebc61382a1",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_04b7530fc891ab925b5f",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_04f8c49d69405653d160",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_050ce522e21a8c417698",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_05a2ddbbdd7604f68bb3",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_0698bbeb96c815a9be39",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_0b15aeefa341491d8e45",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_0b92e76f592343a26687",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_0bf98aaca04b56cf35a3",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_0c01ed5c2d33a560a87d",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_0cecf898c219ffacfc6e",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_0dc814e9c2b36339319b",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_0e1543c662d4f6da636c",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_0e7ab027c6b14463bc1f",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_0eb9148ca56ea2eb5af9",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_0ed79707658ab26da2f9",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_0f33e8b8f4efd31a4573",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_10f63aae5f25ae1e4253",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_11b8fa24524e3d957b47",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_121dcc0d8cc3ab3fce16",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_1222ca210890badd65ee",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_124d5ab7d5600af367eb",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_12b670bab8d8a8a65c66",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_153d18fb38d893432a70",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_1632b7c654810d0c5367",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_166c95f7dd1a59d8fdc9",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_167e3b77a9c44df7e94a",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_1787793ad031fc4bb903",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_17f30eb58eab3c44b1d4",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_18b088f1e13eff00bdc2",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_19a8df7dbc7c4d10e0c0",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_1a517c3eeb4c22bc9bfc",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_1add8bec6efbfc8ccc36",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_1b5f7a1993bc7bfaf1ba",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_1c40a22cd69be812ebeb",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_1c9fd4953a07ee057e35",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_1dbdf9aab2d9be66b590",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_1e55a6f86463682b988f",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_203590a29df9ff1e46d9",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_208406fee6df842eb170",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_21579eb8e133b32b4c96",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_21cd76cb7b72af3fd12c",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_225501bf2bf8328466cc",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_229476a065c0dfd3f928",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_232509ff79f586ac0178",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_23ba6cd32460d57ac30c",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_26e3019b3d4d74569550",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_2711662e81fe007d56ae",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_27a9452c6dd7cac68880",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_29eeda6e791af4c2eb51",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_2aa294562e72dd725775",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_2bb35e8247ed02a25a0b",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_2bf80886fa42712f0711",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_2c3812660909d4a5b30b",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_2ca328047d7d7d60ca23",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_2f26b902f4542fa05371",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_31ad01f978d0f235ee4c",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_31e40f9f43cb88034010",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_32a2c517436fda305407",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_32e54b9423ac60b42efe",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_33c3ce1ffea2063a278b",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_35b216fc17b3cae0f91a",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_35c66a5eb09b4e4eba84",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_3622560cd7b4b53ea511",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_37e639e3844ef515e65d",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_38638d828da17f40c80d",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_38e6dd42f552a993b24f",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_39481a6a24f9d3956e50",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_398b7d66a118ea8dc9e3",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_39ac07c5d7a05a6124be",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_3a55e753e020a9c6ef49",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_3b63641f10d5d3aee67d",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_3bde6b29915fb3cb0aa2",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_3cb7f415a2107ecf8c56",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_3ccd8893dd73780d98da",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_3d058b9d5249647e5188",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_3dccfe80b38578940f36",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_3ea10c5028d9ba7af849",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_40a28ec8e401c134233c",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_416978d92a7890859355",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_42e4fb79f398f53b178f",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_44102df26bfa928675d9",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_45eba4f4f755396ddbf6",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_472e2a5a332c8718ac5a",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_47514e77cf12d4fd767c",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_47c353bc70be1563c759",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_49281b4faf134e1268f7",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_496ae8ff9f61c6d1a867",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_4a1b853d60f7c655efa3",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_4c0cf6b1357c34f40628",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_4d9628c1393f5969b208",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_4e0859173008e570ebba",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_507dd4f528e080f1a66a",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_51b3fa5cfaf8fb1adb03",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_52d4b063a1379ed762ef",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_53f716c2bf433121f8d7",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_53f81de8ca2fd04769b7",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_545339af836b573ecbe0",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_54563a3218890d309b73",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_5609ed11c2d7b1a6a038",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_564f29e3649b24983a30",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_583e9fc390ba89ec28b9",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_5897e14672b503f95efe",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_5960a8fd45f3f4af0253",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_59af76b50d3e831a3f32",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_59cf9830d25efe763555",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_5ac3f0c9227c48f29cb4",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_5b81e1e08036f8c6c484",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_5c8909bbb974fc9cae0d",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_5d127f84fec839bcd302",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_5da665fd7a6f656a1c40",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_5f4eac81a93479f9d491",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_5fad7c97e235cf72605d",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_61b593bd3688a78fdde2",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_61f2f0ce37ec23fa2725",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_6289aa3cc2c7a0c11fa1",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_62c3b0af82a33ec33c29",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_62cf05c1e822a0f46b3f",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_6363a414a859d8fba707",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_639b01ee7eef02c4e6ff",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_63ec11a8870f336e387b",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_653e9bc468a5f6f818d9",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_65ee7c9a6720382db8fd",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_661de925b45f099e8996",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_66f44224a78caa598374",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_6767e5b4719207bc516d",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_67dc026425858ab2a846",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_6863755de38010d45199",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_6b748a55f87c7b759f3f",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_6bfc3bf7639aa6370fc7",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_6d37ebf88e73799be35d",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_6d5f7cb69eed4ecca71f",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_6d9341b5f8d907c13b81",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_6e43d086ae26a7f0a60a",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_6e479d8f8e4ec7a1d3d0",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_6e8d723050a259c0dedc",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_70735fec56ed2b098295",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_70e59e4ad6fdf5fafbcf",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_71ee4cb7a3715d4c2abf",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_71f53a94abd5d43d628b",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_723af07780668fa28609",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_72f232fd25ed207e22ff",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_73a2a663c64efae8c8f6",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_7449d90d05c782796e9b",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_747bf52cb92a78984dae",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_74ab8a42e52c63c5c818",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_75b81d501d2922665f33",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_75ca5c9f8d2ad80518bb",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_7657ed2f7f8e4f0e1cfe",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_76b6fe3fef5c5de92415",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_7851bb9695d6ef4e52b2",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_78829dc3732b91b02243",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_79859aae2732ae9198c0",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_7b5290006d4ab3977cd1",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_7b7b21ceb53e6acce2ea",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_7d5d1984918ef3387e41",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_7d7c5487147164a7890a",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_7d887c83908727dd4142",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_7df58c02ea283d4fd2e8",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_8084d58cf17e80307813",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_844437a6399bebc2d0a4",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_85a49898c5cfc7570b24",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_86686fb809e6278f4c50",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_87d85a05e1c50aef4c4f",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_88a765642af33c3836f2",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_88fb41f6d69acd065bc1",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_8a1d121acb97ba64ed35",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_8b224e0ee069835c1136",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_8b5b8af4bae5308a50ad",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_8b7410672afaec73806c",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_8d3e9ac7bb6dd3b1a42f",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_8da510e09f2b4bd53561",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_8dc4b2d16856bdaa6afc",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_90b3500c30395b1ce513",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_90eef4681454af4aef16",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_9364aa598c34fba7cf30",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_93ad61575ab08f58b683",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_96a2b7f770360d6bfe05",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_972e0ece272c3a98dd96",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_98415892bd5fb94afeb5",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_988f6302fc5e26a5ee53",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_99220438dea37bc18e6f",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_9a32c675ed25ccbb146f",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_9ab11c388de1ef314fca",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_9ae9dbbceb52f6decbca",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_9c4edb5e898853084ec4",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_9cebd72541137e2b5f12",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_9f1c9c45ee4e0e0027f6",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_9f4544106312a6582eab",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_a1cce68c47e71b9bd05f",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_a3fcd9062aec1db8ee4d",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_a4c32af88edb696a8fa9",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_a66c971a559395f112b8",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_a6fa74c9f15a1d8cab2d",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_a7141a41820917b95fc8",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_a743df816105b5551117",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_a8d883f3172ea5d82c48",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_a8e658f04a6182ef6845",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_a8f22d092e2aac736c6f",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_a92ce1f6283aae23c5b9",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_aa871d4b3f1689efc0b9",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_aaa6a84154b10765658a",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_aaf758f5a30b8ff2b2e7",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_abaad1247ed1ab68e23e",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_b08792ded3fb195e635e",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_b0ff989c460f3856ae75",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_b1748dcb401bde9df7de",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_b182a318df939b5f0ede",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_b460ffa21047281ad2ed",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_b48a2345903091abc9a5",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_b4bbb3fd07017dc2be96",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_b52c47529c6736e1bafe",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_b54074e975d052f24fe1",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_b5acd36921b4bfff1e38",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_b5fd043b8f45372ff98b",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_b610deddb299e29e5a99",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_b753ee8a6e21ace92543",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_b87fcac51dedb2d399ac",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_b88e58abdf3a0c8e8609",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_b8bd3ab228f1933d4fc9",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_ba694b9ad62e193e15c8",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_babc3a4522b003afde06",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_bb1ece4efc7de7ba4680",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_bb4c8ef4428b08f54827",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_bd0e8893fe0ce1298af4",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_bde7d16b02616bb93617",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_be6b264b524ab1e08d5c",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_be7ec02ca244c7be9343",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_bfcd060964b9feaa3f09",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_c1593b5e04f0a3c011c6",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_c1893d8b3d0117d7c3e0",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_c23e73b7f3c2b84c148f",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_c27494002d4d78b5172e",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_c37b6f936564d5ecd8b6",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_c3effd6c933c620947c8",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_c3fb88ce06f3b9b5e5de",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_c51824b034d5f0dc297c",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_c51927fbed0a013a9c4d",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_c57d41c978274e605d6c",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_c5b0176f365bd1bc42a5",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_c5c27b48ab542b0e34f7",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_c667b6627cb731e9412b",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_c6927866b5f20ce44e9f",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_c6ae632f0f645bb85710",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_c6d4534f3921d71238ee",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_c8d7d576034ca27e7560",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_c96d2228dcf19994564d",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_ca5a174134196280bad2",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_cab44ecb212a8fbcd48d",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_cae868d0933c6527a34a",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_cbe3a5c1aade44804ffa",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_cca394d26e6e3fdd78dc",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_ccbfcd190eb824f1d78e",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_cd0191512ff5da6d1d65",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_cdef9da4bbbac93ea53c",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_cf389edaf12761cecb7f",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_cf52051eaa8ed8ce7613",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_cfd678f2ea79b4a42b1e",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_d01fd8682dad4e890685",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_d02a7a1e7b6064665f72",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_d1136402055c148a9a24",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_d2ddd5eeaf24e237b23f",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_d3fca0057bc399ea07ec",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_d66f39e363547209e837",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_d79ee07c93674e36f420",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_d7c536ba32a69ffc8dd2",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_d801bc9a898c7a43a8e1",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_d83472681a0cbfb4d3f3",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_d8f5e14c175a88b2150a",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_d94c531fb8dd6b42b9b8",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_d9a3db9902ddcbca8e9f",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_dd489d2044e1f6b2184d",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_dde32907ddd60862a41d",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_df55e99a9c37bf4418db",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_dfa5674f42f30d203b71",
+    "movement_group": "ai_only_improved"
+  },
+  {
+    "article_id": "article_e1fc0926424845998218",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_e2699cfd7b844d1e21b0",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_e2bc8f9ebb1b0f662c00",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_e4731a6bacf173a9e3fd",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_e49c592ff2897d50f749",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_e4ebf8905b4d6831cb29",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_e52521d974f90bfe71ce",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_e725deee380c4b7dd1d4",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_e8f9728f5095439f5f00",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_e913868da7da90dad66c",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_e972be152b346839823e",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_ea2093fed5a137422b02",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_ea85e78c6a15de04c6cc",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_ecc96926dcc17fd0d29d",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_ecd954efe81162162870",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_ed8e513f04385bd278db",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_edb0192eb27e147b480f",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_ede204aef3835bb4aa11",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_ef1979325442dfd26a09",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_f2445fae8d04786444fa",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_f3b49d4aa10558414385",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_f3ec54050c1cfef1dcdf",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_f47390ce5d37b8745530",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_f57a5a50766560b93810",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_f66100b5e8c51f0ae8bd",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_f693f1f43d04618c6a31",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_f6f6a4da41d27a141896",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_f71f78ffa7c7080cf936",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_f866fcaad4fed406bd9c",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_f8a236721168591268c0",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_f8dfd85192c6701af86e",
+    "movement_group": "neither_improved"
+  },
+  {
+    "article_id": "article_fa7d40a547334149f784",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_fb6ef578fe5da24454fa",
+    "movement_group": "search_only_improved"
+  },
+  {
+    "article_id": "article_fcb41830a2684e7daf8b",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_fdba22ac7257ee949145",
+    "movement_group": "both_improved"
+  },
+  {
+    "article_id": "article_fdc96cc94271e3f49056",
+    "movement_group": "both_improved"
+  }
+]

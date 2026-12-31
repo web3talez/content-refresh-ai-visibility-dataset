@@ -1,0 +1,58 @@
+[
+  {
+    "window_days": 28,
+    "metric": "search_impressions",
+    "article_count": 313,
+    "before": 44134,
+    "after": 74479,
+    "unit": "impressions"
+  },
+  {
+    "window_days": 28,
+    "metric": "ai_impressions",
+    "article_count": 313,
+    "before": 10839,
+    "after": 21634,
+    "unit": "impressions"
+  },
+  {
+    "window_days": 28,
+    "metric": "search_clicks",
+    "article_count": 313,
+    "before": 125,
+    "after": 242,
+    "unit": "clicks"
+  },
+  {
+    "window_days": 28,
+    "metric": "landing_sessions",
+    "article_count": 313,
+    "before": 1839,
+    "after": 3590,
+    "unit": "sessions"
+  },
+  {
+    "window_days": 14,
+    "metric": "search_impressions",
+    "article_count": 313,
+    "before": 21511,
+    "after": 38362,
+    "unit": "impressions"
+  },
+  {
+    "window_days": 14,
+    "metric": "ai_impressions",
+    "article_count": 313,
+    "before": 5949,
+    "after": 9369,
+    "unit": "impressions"
+  },
+  {
+    "window_days": 14,
+    "metric": "search_clicks",
+    "article_count": 313,
+    "before": 54,
+    "after": 101,
+    "unit": "clicks"
+  }
+]

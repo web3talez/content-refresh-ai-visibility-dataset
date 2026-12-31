@@ -1,0 +1,17 @@
+[
+  {
+    "direction": "increased",
+    "article_count": 103,
+    "denominator": 313
+  },
+  {
+    "direction": "decreased",
+    "article_count": 95,
+    "denominator": 313
+  },
+  {
+    "direction": "unchanged",
+    "article_count": 115,
+    "denominator": 313
+  }
+]

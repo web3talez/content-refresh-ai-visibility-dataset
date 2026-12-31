@@ -1,0 +1,56 @@
+[
+  {
+    "window_days": 28,
+    "metric": "search_impressions",
+    "article_count": 313,
+    "median_change": 29,
+    "improved_articles": 220,
+    "declined_articles": 83,
+    "unchanged_articles": 10
+  },
+  {
+    "window_days": 28,
+    "metric": "search_clicks",
+    "article_count": 313,
+    "median_change": 0,
+    "improved_articles": 91,
+    "declined_articles": 27,
+    "unchanged_articles": 195
+  },
+  {
+    "window_days": 28,
+    "metric": "ai_impressions",
+    "article_count": 313,
+    "median_change": 7,
+    "improved_articles": 219,
+    "declined_articles": 39,
+    "unchanged_articles": 55
+  },
+  {
+    "window_days": 14,
+    "metric": "search_impressions",
+    "article_count": 313,
+    "median_change": 4,
+    "improved_articles": 194,
+    "declined_articles": 98,
+    "unchanged_articles": 21
+  },
+  {
+    "window_days": 14,
+    "metric": "search_clicks",
+    "article_count": 313,
+    "median_change": 0,
+    "improved_articles": 58,
+    "declined_articles": 24,
+    "unchanged_articles": 231
+  },
+  {
+    "window_days": 14,
+    "metric": "ai_impressions",
+    "article_count": 313,
+    "median_change": 1,
+    "improved_articles": 166,
+    "declined_articles": 55,
+    "unchanged_articles": 92
+  }
+]

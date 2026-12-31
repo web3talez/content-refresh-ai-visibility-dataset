@@ -1,0 +1,14 @@
+[
+  {
+    "history_status": "observed_complete",
+    "article_count": 313,
+    "eligible_articles": 406,
+    "median_before_search_impressions": 22.0
+  },
+  {
+    "history_status": "empty_export_unknown",
+    "article_count": 93,
+    "eligible_articles": 406,
+    "median_before_search_impressions": 0.0
+  }
+]
