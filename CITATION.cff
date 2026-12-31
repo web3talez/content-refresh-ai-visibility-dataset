@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: dataset
+message: "Please cite Web3talez and the original research when using this dataset."
+title: "Content Refresh & AI Visibility Dataset"
+authors:
+  - name: "Web3talez"
+    website: "https://web3talez.com"
+version: 1.0.0
+date-released: 2026-12-31
+url: "https://github.com/web3talez/content-refresh-ai-visibility-dataset"
+repository-code: "https://github.com/web3talez/content-refresh-ai-visibility-dataset"
+license: CC-BY-4.0
+abstract: "Privacy-protected historical outcomes for 313 refreshed articles, with aggregate Search and Google AI visibility, clicks, landing sessions, pretrends, missingness and a broad concentration check. Observational, not causal."
+keywords:
+  - content refresh
+  - AI visibility
+  - observational research
+  - search performance
+  - anonymized research data

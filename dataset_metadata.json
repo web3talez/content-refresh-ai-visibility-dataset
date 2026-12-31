@@ -1,0 +1,165 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Content Refresh & AI Visibility Dataset",
+  "description": "Privacy-protected historical outcomes for 313 refreshed articles, plus whole-cohort Search and Google AI metrics, pretrends, missingness, concentration and broad overlapping refresh-type summaries. Observational, not causal.",
+  "url": "https://github.com/web3talez/content-refresh-ai-visibility-dataset",
+  "identifier": "https://github.com/web3talez/content-refresh-ai-visibility-dataset/tree/v1.0.0",
+  "version": "1.0.0",
+  "datePublished": "2026-12-31",
+  "temporalCoverage": "2026",
+  "creator": {
+    "@type": "Organization",
+    "name": "Web3talez",
+    "url": "https://web3talez.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Web3talez",
+    "url": "https://web3talez.com"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "keywords": [
+    "content refresh",
+    "AI visibility",
+    "search performance",
+    "observational research",
+    "anonymized data"
+  ],
+  "measurementTechnique": "Equal article-relative 28-day and 14-day before-and-after windows, excluding refresh day. Individual numeric histories are withheld; released arithmetic uses public aggregate inputs.",
+  "isBasedOn": {
+    "@type": "ScholarlyArticle",
+    "url": "https://web3talez.com/research/does-fixing-old-content-actually",
+    "name": "Does Fixing Old Content Actually Improve AI Visibility?"
+  },
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "ai_concentration.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/ai_concentration.csv",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "ai_concentration.json",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/ai_concentration.json",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "ai_missingness.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/ai_missingness.csv",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "ai_missingness.json",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/ai_missingness.json",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "ai_outlier_summary.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/ai_outlier_summary.csv",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "ai_outlier_summary.json",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/ai_outlier_summary.json",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "ai_pretrend_directions.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/ai_pretrend_directions.csv",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "ai_pretrend_directions.json",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/ai_pretrend_directions.json",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "ai_relative_period_totals.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/ai_relative_period_totals.csv",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "ai_relative_period_totals.json",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/ai_relative_period_totals.json",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "articles.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/articles.csv",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "articles.json",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/articles.json",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "metric_distributions.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/metric_distributions.csv",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "metric_distributions.json",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/metric_distributions.json",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "refresh_type_summaries.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/refresh_type_summaries.csv",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "refresh_type_summaries.json",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/refresh_type_summaries.json",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "window_totals.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/window_totals.csv",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "window_totals.json",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/web3talez/content-refresh-ai-visibility-dataset/v1.0.0/data/window_totals.json",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}
