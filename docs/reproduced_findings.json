@@ -1,0 +1,209 @@
+{
+  "version": "1.0.0",
+  "article_count": 313,
+  "unique_anonymous_ids": 313,
+  "movement_groups": {
+    "ai_only_improved": 29,
+    "both_improved": 190,
+    "neither_improved": 64,
+    "search_only_improved": 30
+  },
+  "main_metrics": {
+    "search_impressions": {
+      "before": 44134,
+      "after": 74479,
+      "absolute_change": 30345,
+      "relative_change_percent": 68.75651425205056
+    },
+    "ai_impressions": {
+      "before": 10839,
+      "after": 21634,
+      "absolute_change": 10795,
+      "relative_change_percent": 99.59405849248085
+    },
+    "search_clicks": {
+      "before": 125,
+      "after": 242,
+      "absolute_change": 117,
+      "relative_change_percent": 93.60000000000001
+    },
+    "landing_sessions": {
+      "before": 1839,
+      "after": 3590,
+      "absolute_change": 1751,
+      "relative_change_percent": 95.21479064709081
+    }
+  },
+  "scope": "Counts derive from anonymous outcomes; exact metric arithmetic derives from released whole-cohort inputs. Individual histories are withheld.",
+  "search_ctr": {
+    "before": 0.002832283500249241,
+    "after": 0.003249238040252957,
+    "change_percentage_points": 0.0416954540003716
+  },
+  "ai_pretrend": {
+    "earlier_before": 8698,
+    "immediate_before": 10839,
+    "relative_change_percent": 24.614853989422855,
+    "direction_counts": {
+      "increased": 103,
+      "decreased": 95,
+      "unchanged": 115
+    }
+  },
+  "ai_missingness": {
+    "observed_articles": 313,
+    "unknown_empty_histories": 93,
+    "eligible_articles": 406,
+    "unknown_share": 0.229064039408867
+  },
+  "top_ten_ai_after_share": 0.6361283165387815,
+  "excluding_ten_highest_after_ai": {
+    "rule": "exclude_ten_highest_after_ai",
+    "retained_articles": 303,
+    "excluded_articles": 10,
+    "before_ai_impressions": 1740,
+    "after_ai_impressions": 7872,
+    "median_change": 6,
+    "relative_change_percent": 352.4137931034483
+  },
+  "fourteen_day_metrics": [
+    {
+      "window_days": 14,
+      "metric": "search_impressions",
+      "article_count": 313,
+      "before": 21511,
+      "after": 38362,
+      "unit": "impressions",
+      "absolute_change": 16851,
+      "relative_change_percent": 78.33666496211241
+    },
+    {
+      "window_days": 14,
+      "metric": "ai_impressions",
+      "article_count": 313,
+      "before": 5949,
+      "after": 9369,
+      "unit": "impressions",
+      "absolute_change": 3420,
+      "relative_change_percent": 57.48865355521936
+    },
+    {
+      "window_days": 14,
+      "metric": "search_clicks",
+      "article_count": 313,
+      "before": 54,
+      "after": 101,
+      "unit": "clicks",
+      "absolute_change": 47,
+      "relative_change_percent": 87.03703703703704
+    }
+  ],
+  "preserved_distributions": [
+    {
+      "window_days": 28,
+      "metric": "search_impressions",
+      "article_count": 313,
+      "median_change": 29,
+      "improved_articles": 220,
+      "declined_articles": 83,
+      "unchanged_articles": 10
+    },
+    {
+      "window_days": 28,
+      "metric": "search_clicks",
+      "article_count": 313,
+      "median_change": 0,
+      "improved_articles": 91,
+      "declined_articles": 27,
+      "unchanged_articles": 195
+    },
+    {
+      "window_days": 28,
+      "metric": "ai_impressions",
+      "article_count": 313,
+      "median_change": 7,
+      "improved_articles": 219,
+      "declined_articles": 39,
+      "unchanged_articles": 55
+    },
+    {
+      "window_days": 14,
+      "metric": "search_impressions",
+      "article_count": 313,
+      "median_change": 4,
+      "improved_articles": 194,
+      "declined_articles": 98,
+      "unchanged_articles": 21
+    },
+    {
+      "window_days": 14,
+      "metric": "search_clicks",
+      "article_count": 313,
+      "median_change": 0,
+      "improved_articles": 58,
+      "declined_articles": 24,
+      "unchanged_articles": 231
+    },
+    {
+      "window_days": 14,
+      "metric": "ai_impressions",
+      "article_count": 313,
+      "median_change": 1,
+      "improved_articles": 166,
+      "declined_articles": 55,
+      "unchanged_articles": 92
+    }
+  ],
+  "preserved_refresh_type_summaries": [
+    {
+      "refresh_type": "Content rewrite",
+      "window_days": 28,
+      "article_count": 284,
+      "median_search_impression_change": 27.0,
+      "median_ai_impression_change": 7.0
+    },
+    {
+      "refresh_type": "Descriptions and metadata",
+      "window_days": 28,
+      "article_count": 296,
+      "median_search_impression_change": 31.5,
+      "median_ai_impression_change": 7.0
+    },
+    {
+      "refresh_type": "Titles and headings",
+      "window_days": 28,
+      "article_count": 263,
+      "median_search_impression_change": 25,
+      "median_ai_impression_change": 6
+    },
+    {
+      "refresh_type": "Internal links",
+      "window_days": 28,
+      "article_count": 265,
+      "median_search_impression_change": 24,
+      "median_ai_impression_change": 6
+    },
+    {
+      "refresh_type": "Structured data",
+      "window_days": 28,
+      "article_count": 307,
+      "median_search_impression_change": 31,
+      "median_ai_impression_change": 7
+    },
+    {
+      "refresh_type": "Images",
+      "window_days": 28,
+      "article_count": 22,
+      "median_search_impression_change": 42.5,
+      "median_ai_impression_change": 6.5
+    },
+    {
+      "refresh_type": "Technical and URL settings",
+      "window_days": 28,
+      "article_count": 14,
+      "median_search_impression_change": 21.5,
+      "median_ai_impression_change": 5.0
+    }
+  ],
+  "interpretation": "Observational association only. Google Web Search and Google AI impressions overlap; do not add them as independent reach."
+}
